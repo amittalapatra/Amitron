@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amitron Technologies: AI Training and Cloud Apps</title>
+<meta name="claude:search" content="A one-page portfolio website for Amitron Technologies, offering AI training and cloud application development. Visitors browse services, case studies, pricing and FAQs, and draft an enquiry. Creamy white design with green text, orange buttons and a terracotta grid background.">
+<meta name="description" content="Practical AI training and cloud application development for students, professionals and teams. Book a free consultation.">
+<meta property="og:title" content="Amitron Technologies: AI Training and Cloud Apps">
+<meta property="og:description" content="Learn AI by building it, and ship it to the cloud.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#fbf6ea;--card:#fffdf7;--ink:#1d3b2a;--mute:#2f5a41;--blue:#f28c28;--on:#14301f;--amber:#f28c28;--line:#e5dbc2;--grid:#ebcdbd;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(var(--grid) 1px,transparent 1px) 0 0/32px 32px,var(--bg);color:var(--ink);font:400 17px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 16px}
+h1{font-size:clamp(2.4rem,6vw,4.4rem)}h2{font-size:clamp(1.8rem,4vw,2.6rem)}h3{font-size:1.25rem}
+a{color:var(--ink)}p{color:var(--mute);margin:0 0 16px}
+.w{max-width:1100px;margin:auto;padding:0 24px}section{padding:32px 20px;margin:32px 0;background:var(--bg);border-radius:16px}
+header{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:12}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding-block:12px}nav b{margin-right:auto;font-family:"Bricolage Grotesque",sans-serif}nav a{text-decoration:none;color:var(--ink)}
+.btn,button{font:600 1rem "Source Sans 3",sans-serif;border:1px solid var(--blue);border-radius:8px;padding:10px 16px;background:var(--blue);color:var(--on);cursor:pointer;text-decoration:none;display:inline-block}
+nav a.btn{color:var(--on)}.alt{background:var(--card);color:var(--ink)}:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 12px 32px -20px #1d3b2a66}
+.pipe{background:var(--card);color:var(--ink);border:2px solid var(--blue);border-radius:24px;padding:24px}
+.pipe button{background:var(--card);color:var(--ink);margin:0 4px 8px 0}.pipe button[aria-pressed=true]{background:var(--amber);color:var(--on);border-color:var(--amber)}
+ol{list-style:none;padding:0;margin:16px 0 0}ol li{border-left:3px solid var(--amber);padding:0 0 16px 16px}
+.pop{border:3px solid var(--amber)}.price{font-size:1.6rem;font-weight:600;color:var(--ink)}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}
+input,textarea,select{width:100%;font:inherit;padding:10px;margin:4px 0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hp{position:absolute;left:-9999px}footer{background:var(--bg);border-top:1px solid var(--line);padding:32px 0}
+table{width:100%;border-collapse:collapse}td,th{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="w"><b>Amitron Technologies</b><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a class="btn" href="#contact">Book a free call</a></nav></header>
+<main class="w">
+<section class="g" style="align-items:center">
+<div><h1>Learn AI by building it. Then run it in the cloud.</h1><p>Hands-on AI training and cloud application development for students, professionals and business teams.</p><a class="btn" href="#contact">Book my free consultation</a> <a class="btn alt" href="#work">See project examples</a></div>
+<div class="pipe"><h3>Choose your path</h3><button aria-pressed="true" data-p="0">Learn AI</button><button aria-pressed="false" data-p="1">Build a cloud app</button><ol id="steps" aria-live="polite"></ol></div>
+</section>
+<section id="about"><h2>About us</h2><div class="g"><p>Amitron Technologies teaches people to use AI on real problems and builds the cloud software that puts it to work. Our mission is to make both skills practical. Our vision is that any team can ship a useful AI tool.</p><div class="c"><h3>Amit Talapatra</h3><p>Lead AI trainer. [Years of experience, certifications and a short background.]</p></div></div></section>
+<section id="services"><h2>What we do</h2><div class="g">
+<div class="c"><h3>AI training</h3><p>Workshops on prompting, Python, machine learning and generative AI. You leave with a working project.</p><a href="#contact">Plan my training</a></div>
+<div class="c"><h3>Cloud application development</h3><p>Web apps, APIs and dashboards that your team can reach from anywhere and grow as demand rises.</p><a href="#contact">Discuss my app</a></div>
+<div class="c"><h3>AI integration</h3><p>Chat assistants and automation added to your existing tools, so routine work takes less time.</p><a href="#contact">Automate a task</a></div></div></section>
+<section><h2>Why choose us</h2><div style="overflow-x:auto"><table><tr><th>What you get</th><th>Amitron</th><th>Recorded courses</th></tr><tr><td>Practice on your own problem</td><td>Yes</td><td>Rarely</td></tr><tr><td>Live feedback from a trainer</td><td>Yes</td><td>Usually no</td></tr><tr><td>Help deploying to the cloud</td><td>Yes</td><td>Varies</td></tr></table></div></section>
+<section id="work"><h2>Project examples</h2><p>Illustrative examples. Replace them with your real projects and measured results.</p>
+<p><button class="alt" data-f="all">All</button> <button class="alt" data-f="train">Training</button> <button class="alt" data-f="cloud">Cloud</button></p><div class="g">
+<div class="c" data-k="train"><h3>Team AI workshop</h3><p>Before: manual report writing. After: AI-assisted drafts. Result: [hours saved per week].</p></div>
+<div class="c" data-k="cloud"><h3>Booking application</h3><p>Before: phone and spreadsheet. After: online booking. Result: [change in bookings].</p></div>
+<div class="c" data-k="cloud"><h3>Support assistant</h3><p>Before: slow replies. After: instant answers to common questions. Result: [response time].</p></div></div></section>
+<section id="pricing"><h2>Pricing</h2><div class="g">
+<div class="c"><h3>Starter</h3><p class="price">₹799</p><p>Intro workshop<br>Course materials<br>Certificate of completion</p><a class="btn alt" href="#contact">Join a workshop</a></div>
+<div class="c pop"><h3>Pro (most popular)</h3><p class="price">₹1499</p><p>Multi-week training<br>Guided project<br>Cloud deployment help</p><a class="btn" href="#contact">Start my project</a></div>
+<div class="c"><h3>Premium</h3><p class="price">Custom quote</p><p>Team training<br>Custom cloud application<br>Ongoing support</p><a class="btn alt" href="#contact">Get my quote</a></div></div><p><a href="#faq">Questions about pricing?</a></p></section>
+<section id="faq"><h2>Common questions</h2>
+<details><summary>Do I need coding experience?</summary><p>No. Introductory training starts from the basics.</p></details>
+<details><summary>Is training online or in person?</summary><p>[State your formats and locations.]</p></details>
+<details><summary>Which cloud platforms do you use?</summary><p>[List platforms, for example AWS, Azure or Google Cloud.]</p></details>
+<details><summary>How long does an app take?</summary><p>It depends on scope. You receive a timeline with your quote.</p></details></section>
+<section id="contact" class="g"><div><h2>Tell us your goal</h2><p>Email: [email address]<br>Phone: [phone number]<br>Location: [city]</p><p>Free AI starter checklist: ask for it in your message.</p></div>
+<form class="c" id="form"><label>Name<input name="n" required></label><label>Email<input name="e" type="email" required></label><label>I need<select name="s"><option>AI training</option><option>A cloud application</option><option>The AI starter checklist</option></select></label><label>Message<textarea name="m" rows="3" required></textarea></label><input class="hp" name="trap" tabindex="-1" autocomplete="off" aria-hidden="true"><button>Prepare my enquiry</button><p id="out" role="status" style="white-space:pre-wrap;margin-top:12px"></p></form></section>
+</main>
+<footer><div class="w"><p><a href="#about">About</a> · <a href="#services">Services</a> · <a href="#faq">FAQ</a> · <a href="#contact">Contact</a></p><p>LinkedIn: [link] · YouTube: [link] · Privacy: [link] · Terms: [link]</p><p>© 2026 Amitron Technologies</p></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Amitron Technologies","description":"AI training and cloud application development"}</script>
+<script>
+const $=s=>document.querySelectorAll(s);
+const P=[["Understand the basics","Practise on your data","Build a project","Deploy and share it"],["Define the problem","Design the screens","Build and test","Launch and monitor"]];
+function path(i){document.getElementById("steps").innerHTML=P[i].map(t=>"<li>"+t+"</li>").join("");$("[data-p]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p==i))}
+$("[data-p]").forEach(b=>b.onclick=()=>path(+b.dataset.p));path(0);
+$("[data-f]").forEach(b=>b.onclick=()=>$("[data-k]").forEach(c=>c.hidden=b.dataset.f!="all"&&c.dataset.k!=b.dataset.f));
+document.getElementById("form").onsubmit=e=>{e.preventDefault();const f=e.target.elements;if(f.trap.value)return;document.getElementById("out").textContent="Not sent yet. Copy this and email it to us:\n\nName: "+f.n.value+"\nEmail: "+f.e.value+"\nI need: "+f.s.value+"\n"+f.m.value};
+</script>
+</body>
+</html>
